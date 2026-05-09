@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wander & Write | Personal Blog</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; background: #faf9f8; color: #1a1a1a; line-height: 1.6; }
+        .header { background: #2c3e50; color: white; text-align: center; padding: 3rem 1rem 2rem; border-bottom: 5px solid #e67e22; }
+        .header h1 { font-size: 3rem; letter-spacing: 2px; margin-bottom: 0.5rem; }
+        .header p { font-size: 1.1rem; opacity: 0.9; }
+        .nav { background: #34495e; text-align: center; padding: 1rem; position: sticky; top: 0; }
+        .nav a { color: white; text-decoration: none; margin: 0 1.5rem; font-size: 1.1rem; transition: color 0.3s; }
+        .nav a:hover { color: #e67e22; }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        .post { background: white; margin-bottom: 2.5rem; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .post:hover { transform: translateY(-3px); }
+        .post h2 { color: #2c3e50; margin-bottom: 0.5rem; font-size: 1.8rem; }
+        .post-meta { color: #e67e22; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 1rem; letter-spacing: 1px; }
+        .post-content { color: #444; margin: 1rem 0; }
+        .read-more { display: inline-block; color: #e67e22; text-decoration: none; font-weight: bold; margin-top: 0.5rem; cursor: pointer; }
+        .read-more:hover { color: #2c3e50; }
+        .full-post { display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 2px solid #eee; line-height: 1.8; }
+        .full-post.show { display: block; }
+        .sidebar { background: white; padding: 1.5rem; margin-top: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .sidebar h3 { color: #2c3e50; margin-bottom: 1rem; border-left: 4px solid #e67e22; padding-left: 0.75rem; }
+        .sidebar ul { list-style: none; }
+        .sidebar li { margin-bottom: 0.5rem; }
+        .sidebar a { color: #555; text-decoration: none; transition: color 0.3s; }
+        .sidebar a:hover { color: #e67e22; }
+        .footer { background: #2c3e50; color: white; text-align: center; padding: 2rem; margin-top: 3rem; font-size: 0.9rem; }
+        @media (max-width: 768px) {
+            .header h1 { font-size: 2rem; }
+            .nav a { margin: 0 0.75rem; font-size: 0.95rem; }
+            .container { padding: 1rem; }
+            .post { padding: 1.25rem; }
+            .post h2 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Wander & Write</h1>
+        <p>Stories, thoughts, and everything in between</p>
+    </div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">Archive</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="container">
+        <article class="post">
+            <h2>The Art of Slow Living</h2>
+            <div class="post-meta">📅 May 9, 2026 | ✍️ 4 min read</div>
+            <div class="post-content">
+                <p>In a world that glorifies busy, choosing slow feels rebellious. Today, I want to share why stepping back might be the most productive thing you can do...</p>
+            </div>
+            <a class="read-more" onclick="togglePost('full1', this)">Continue Reading →</a>
+            <div id="full1" class="full-post">
+                <p>In a world that glorifies busy, choosing slow feels rebellious. For years, I measured my worth by how full my calendar was, how many emails I answered, how little sleep I could survive on. It was exhausting, and worse—it was unsustainable.</p>
+                <p>Slow living isn't about doing nothing. It's about doing things with intention. It's cooking a meal without rushing, taking a walk without a destination, having a conversation without glancing at your phone.</p>
+                <p>The shift started small. I turned off notifications. I stopped multitasking. I began saying "no" to things that didn't align with what I truly valued. The result? Less anxiety, more presence, and ironically—more creativity and productivity.</p>
+                <p>Science backs this up. Our brains need downtime to consolidate memories, make connections, and recharge. Constant busy-ness leads to burnout, not breakthroughs.</p>
+                <p>If you're feeling overwhelmed, try this today: pick one thing you normally rush through—eating, walking, even breathing—and slow it down by half. Notice what changes.</p>
+                <p>You might discover, as I did, that slow is not the opposite of productive. It's the foundation of it.</p>
+            </div>
+        </article>
+
+        <article class="post">
+            <h2>Finding Creativity in Routine</h2>
+            <div class="post-meta">📅 May 2, 2026 | ✍️ 3 min read</div>
+            <div class="post-content">
+                <p>We often think creativity strikes like lightning. But what if the secret to consistent inspiration is actually boring, predictable routines? Here's what I learned...</p>
+            </div>
+            <a class="read-more" onclick="togglePost('full2', this)">Continue Reading →</a>
+            <div id="full2" class="full-post">
+                <p>We often think creativity strikes like lightning—unpredictable, dramatic, and rare. But after interviewing dozens of artists, writers, and innovators, I've found the opposite to be true.</p>
+                <p>The most creative people I know have boring routines. They wake up at the same time. They write or create at the same hour every day. They follow rituals that would seem mundane to outsiders.</p>
+                <p>Why? Because routine conserves decision-making energy. When your basic structure is automatic, your brain has more resources left for creative work. Routine doesn't kill creativity—it creates the container where creativity can safely emerge.</p>
+                <p>Think of it like tending a garden. You can't force a seed to grow faster by yelling at it. But you can water it every morning, pull the weeds, and wait. Routine is the watering can.</p>
+                <p>My own routine is simple: coffee, 20 minutes of reading, then two hours of focused writing before checking email. Nothing glamorous. But it's produced more finished work in six months than the previous two years of "waiting for inspiration."</p>
+                <p>So if you're stuck, don't wait for a lightning bolt. Build a small, repeatable container. Show up at the same time tomorrow. The lightning will find you there.</p>
+            </div>
+        </article>
+
+        <article class="post">
+            <h2>Lessons from 30 Days of Morning Pages</h2>
+            <div class="post-meta">📅 April 25, 2026 | ✍️ 5 min read</div>
+            <div class="post-content">
+                <p>Every morning, I write three pages of stream-of-consciousness. After a month, I've noticed surprising changes in how I think, create, and problem-solve...</p>
+            </div>
+            <a class="read-more" onclick="togglePost('full3', this)">Continue Reading →</a>
+            <div id="full3" class="full-post">
+                <p>Thirty days ago, I committed to a simple practice: every morning, before checking my phone or email, I would fill three pages with whatever came to mind. No editing. No judgment. Just raw, unfiltered writing.</p>
+                <p>The concept comes from Julia Cameron's "The Artist's Way," and I'd always been skeptical. Three pages seemed like a lot. What if I had nothing to say? What if it was just repetitive complaining?</p>
+                <p>Spoiler: most of it IS repetitive complaining. And that's exactly the point.</p>
+                <p>The first week was painful. My handwriting was messy. My thoughts were shallow. I wrote a lot about being tired, about not wanting to write, about how my coffee wasn't strong enough.</p>
+                <p>By week two, something shifted. The complaints started to clear out like dust being swept from a room. Beneath them, real thoughts emerged—ideas I didn't know I had, problems I didn't know I was worried about, solutions I couldn't see before.</p>
+                <p>By week three, I noticed changes outside of writing. I was less reactive during the day. I felt calmer. Small annoyances that used to ruin my morning lost their power because I'd already purged them onto paper.</p>
+                <p>Now at 30 days, I can honestly say Morning Pages has been one of the most transformative practices I've tried. It's not about producing art. It's about clearing the channel so art can flow through.</p>
+                <p>The biggest lesson? Showing up messy is better than not showing up at all. The pages don't care if you're brilliant. They just want you to write.</p>
+                <p>If you're curious, try it for a week. Don't judge the content. Just fill the pages. You might be surprised what you find waiting underneath all that noise.</p>
+            </div>
+        </article>
+
+        <div class="sidebar">
+            <h3>📖 About Me</h3>
+            <p>Writer, dreamer, and coffee enthusiast. Sharing stories about life, creativity, and the beautiful mess in between.</p>
+        </div>
+
+        <div class="sidebar">
+            <h3>🏷️ Categories</h3>
+            <ul>
+                <li><a href="#">Life & Musings</a></li>
+                <li><a href="#">Creativity</a></li>
+                <li><a href="#">Travel Stories</a></li>
+                <li><a href="#">Book Notes</a></li>
+                <li><a href="#">Mindfulness</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Wander & Write | All thoughts, beautifully unpolished</p>
+    </div>
+
+    <script>
+        function togglePost(fullId, linkElement) {
+            var fullContent = document.getElementById(fullId);
+            if (fullContent.classList.contains('show')) {
+                fullContent.classList.remove('show');
+                linkElement.textContent = 'Continue Reading →';
+            } else {
+                fullContent.classList.add('show');
+                linkElement.textContent = 'Show Less ←';
+            }
+        }
+    </script>
+</body>
+</html>
